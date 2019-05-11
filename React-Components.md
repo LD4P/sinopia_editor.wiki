@@ -7,8 +7,9 @@ Sinopia's Linked Data Editor has a hierarchy of components with `<RootContainer>
 
 [[images/offcanvas-router.png|OffCanvas Body and Menu with BrowserRouter]]
 
-The `<RootContainer>` also imports the `App` component that contains the
-### HomePage 
+The `<RootContainer>` also imports the `<App>` component that is a child of the `<BrowserRouter>` component.
+
+### <App> and <HomePage> Components 
 
 [RDUX]: https://redux.js.org/
 [REACT]: https://reactjs.org/

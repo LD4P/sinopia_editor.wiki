@@ -21,13 +21,7 @@ The `<App>` component filters a route and maps an incoming route to these specif
 
 ### `<ImportResourceTemplate>` Component
 
-### `<Editor>` Component
 
-#### `<ResourceTemplate>`, `<ResourceTemplateForm>`, and `<PropertyPanel>` Components
-
-#### `<InputLiteral>`, `<InputListLOC>`, and `<InputLookupQA>` Components
-
-#### `<PropertyResourceTemplate>` and `<PropertyTemplateOutline>` 
 
 ### `<Login>`, `<CanvasMenu>`, and `<FourOhFour>` Components
 

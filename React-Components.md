@@ -8,7 +8,7 @@ Sinopia's Linked Data Editor has a hierarchy of components with `<RootContainer>
 
 The `<RootContainer>` also imports the `<App>` component that is a child of the `<BrowserRouter>` component.
 
-### `<App>` Component
+### `<App>` and `<Header>` Components
 The `<App>` component filters a route and maps an incoming route to these specific components:
 * [`<HomePage>`](#homepage-component) 
 * [`<Editor>`](https://github.com/LD4P/sinopia_editor/wiki/Editor-Component) 
@@ -17,11 +17,10 @@ The `<App>` component filters a route and maps an incoming route to these specif
 * [`<CanvasMenu>`](#login-canvasmenu-and-fourohfour-components)
 * [`<FourOhFour>`](#login-canvasmenu-and-fourohfour-components)
 
+The `<App>` component also contains the `<Footer>` that is then persent. 
+
 ### `<HomePage>` Component
 
-### `<ImportResourceTemplate>` Component
-
-#### `<UpdateResourceModal>` Component
 
 ### `<Login>`, `<CanvasMenu>`, and `<FourOhFour>` Components
 

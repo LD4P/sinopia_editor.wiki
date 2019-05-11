@@ -21,6 +21,7 @@ The `<App>` component also contains the `<Footer>` that is then persent.
 
 ### `<HomePage>` Component
 
+#### `<NewsPanel>` 
 
 ### `<Login>`, `<CanvasMenu>`, and `<FourOhFour>` Components
 

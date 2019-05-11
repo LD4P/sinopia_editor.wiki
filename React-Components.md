@@ -12,7 +12,7 @@ The `<RootContainer>` also imports the `<App>` component that is a child of the 
 The `<App>` component filters a route and maps an incoming route to these specific components:
 * [`<HomePage>`](#homepage-component) 
 * [`<Editor>`](https://github.com/LD4P/sinopia_editor/wiki/Editor-Component) 
-* [`<ImportResourceTemplate>`](#importresourcetemplate-component)
+* [`<ImportResourceTemplate>`](https://github.com/LD4P/sinopia_editor/wiki/ImportResourceTemplate-Component)
 * [`<Login>`](#login-canvasmenu-and-fourohfour-components)
 * [`<CanvasMenu>`](#login-canvasmenu-and-fourohfour-components)
 * [`<FourOhFour>`](#login-canvasmenu-and-fourohfour-components)

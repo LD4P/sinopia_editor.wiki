@@ -13,15 +13,21 @@ The `<App>` component filters a route and maps an incoming route to these specif
 * [`<HomePage>`](#homepage-component) 
 * [`<Editor>`](#editor-component) 
 * [`<ImportResourceTemplate>`](#importresourcetemplate-component)
-* [`<Login>`]()
-* [`<CanvasMenu>`]()
-* [`<FourOhFour>`]()
+* [`<Login>`](#login-canvasmenu-and-fourohfour-components)
+* [`<CanvasMenu>`](#login-canvasmenu-and-fourohfour-components)
+* [`<FourOhFour>`](#login-canvasmenu-and-fourohfour-components)
 
 ### `<HomePage>` Component
 
 ### `<ImportResourceTemplate>` Component
 
 ### `<Editor>` Component
+
+#### `<ResourceTemplate>`, `<ResourceTemplateForm>`, and `<PropertyPanel>` Components
+
+#### `<InputLiteral>`, `<InputListLOC>`, and `<InputLookupQA>` Components
+
+#### `<PropertyResourceTemplate>` and `<PropertyTemplateOutline>` 
 
 ### `<Login>`, `<CanvasMenu>`, and `<FourOhFour>` Components
 

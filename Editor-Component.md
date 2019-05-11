@@ -7,7 +7,8 @@
 ### `<InputLiteral>`, `<InputListLOC>`, `<InputLookupQA>`, and `<PropertyRemark>` Components
 
 
-### `<PropertyResourceTemplate>` Component
+### `<PropertyPanel>` and <PropertyResourceTemplate>` Components
 [[images/editor-property-panels.png|Editor Property Panels]]
-#### `<PropertyTemplateOutline>`
+
+#### Detail `<PropertyTemplateOutline>`
 #### `<PropertyActionButtons>` Component with `<MintButton>` and `<AddButton>`

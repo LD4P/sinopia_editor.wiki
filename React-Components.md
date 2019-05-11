@@ -12,10 +12,10 @@ The `<RootContainer>` also imports the `<App>` component that is a child of the 
 The `<App>` component filters a route and maps an incoming route to these specific components:
 * [`<HomePage>`](#homepage-component) 
 * [`<Editor>`](#editor-component) 
-* `<ImportResourceTemplate>`
-* `<Login>`
-* `<CanvasMenu>`
-* `<FourOhFour>`
+* [`<ImportResourceTemplate>`](#importresourcetemplate-component)
+* [`<Login>`]()
+* [`<CanvasMenu>`]()
+* [`<FourOhFour>`]()
 
 ### `<HomePage>` Component
 

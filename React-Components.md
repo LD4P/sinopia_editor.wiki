@@ -23,6 +23,9 @@ The `<App>` component also contains the `<Footer>`.
 [[images/homepage-footer.png|HomePage and Footer Components]]
 
 #### `<NewsPanel>` Component
+##### `<NewsItem>` Component
+##### `<LoginPanel>` Component
+#### `<DescPanel>` Component
 
 ### `<Login>`, `<CanvasMenu>`, and `<FourOhFour>` Components
 

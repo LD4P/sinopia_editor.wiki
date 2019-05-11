@@ -21,7 +21,7 @@ The `<App>` component filters a route and maps an incoming route to these specif
 
 ### `<ImportResourceTemplate>` Component
 
-
+#### `<UpdateResourceModal>` Component
 
 ### `<Login>`, `<CanvasMenu>`, and `<FourOhFour>` Components
 

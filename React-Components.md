@@ -17,9 +17,10 @@ The `<App>` component filters a route and maps an incoming route to these specif
 * [`<CanvasMenu>`](#login-canvasmenu-and-fourohfour-components)
 * [`<FourOhFour>`](#login-canvasmenu-and-fourohfour-components)
 
-The `<App>` component also contains the `<Footer>` that is then persent. 
+The `<App>` component also contains the `<Footer>`. 
 
 ### `<HomePage>` Component
+[[images/homepage-footer.png|HomePage and Footer Components]]
 
 #### `<NewsPanel>` Component
 

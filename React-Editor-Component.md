@@ -10,7 +10,8 @@
 
 ### `<PropertyPanel>` and `<PropertyResourceTemplate>` Components
 [[images/editor-property-panels.png|Editor Property Panels]]
-
+#### `<PropertyPanel>` Component
+#### `<PropertyResourceTemplate>`
 ### `<InputLiteral>`, `<InputListLOC>`, `<InputLookupQA>`, and `<PropertyRemark>` Components
 #### `<InputLiteral>` Component
 #### `<InputListLOC>` Component

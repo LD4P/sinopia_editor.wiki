@@ -5,7 +5,7 @@
 [[images/resource-template-form.png|ResourceTemplate, ResourceTemplate, and RDFModal]]
 
 #### `<ResourceTemplateForm>` Component
-##### `<ResourceTemplateForm> Component
+##### `<ResourceTemplateForm>` Component
 #### `<RDFModal>` Component
 
 ### `<PropertyPanel>` and `<PropertyResourceTemplate>` Components

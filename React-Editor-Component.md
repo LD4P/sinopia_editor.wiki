@@ -17,5 +17,5 @@
 #### `<InputListLOC>` Component
 #### `<InputLookupQA>` Component
 #### `<PropertyRemark>` Component 
-#### Detail `<PropertyTemplateOutline>`
+#### `<PropertyTemplateOutline>`
 #### `<PropertyActionButtons>` Component with `<MintButton>` and `<AddButton>`

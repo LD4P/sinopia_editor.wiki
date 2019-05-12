@@ -1,8 +1,12 @@
 ## `<Editor>` Component
 
 
-### `<ResourceTemplate>`, `<ResourceTemplateForm>` and `<RDFModal>` Components
+### ``<ResourceTemplateForm>``, `<ResourceTemplateForm>` and `<RDFModal>` Components
 [[images/resource-template-form.png|ResourceTemplate, ResourceTemplate, and RDFModal]]
+
+#### `<ResourceTemplateForm>` Component
+##### `<ResourceTemplateForm> Component
+#### `<RDFModal>` Component
 
 ### `<PropertyPanel>` and `<PropertyResourceTemplate>` Components
 [[images/editor-property-panels.png|Editor Property Panels]]

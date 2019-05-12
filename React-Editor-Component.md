@@ -1,10 +1,10 @@
 ## `<Editor>` Component
 
 
-### ``<ResourceTemplateForm>``, `<ResourceTemplateForm>` and `<RDFModal>` Components
+### ``<ResourceTemplate>``, `<ResourceTemplateForm>` and `<RDFModal>` Components
 [[images/resource-template-form.png|ResourceTemplate, ResourceTemplate, and RDFModal]]
 
-#### `<ResourceTemplateForm>` Component
+#### `<ResourceTemplate>` Component
 ##### `<ResourceTemplateForm>` Component
 #### `<RDFModal>` Component
 

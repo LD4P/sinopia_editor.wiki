@@ -12,6 +12,9 @@
 [[images/editor-property-panels.png|Editor Property Panels]]
 
 ### `<InputLiteral>`, `<InputListLOC>`, `<InputLookupQA>`, and `<PropertyRemark>` Components
-
+#### `<InputLiteral>` Component
+#### `<InputListLOC>` Component
+#### `<InputLookupQA>` Component
+#### `<PropertyRemark>` Component 
 #### Detail `<PropertyTemplateOutline>`
 #### `<PropertyActionButtons>` Component with `<MintButton>` and `<AddButton>`

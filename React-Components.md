@@ -11,9 +11,9 @@ The `<RootContainer>` also imports the `<App>` component that is a child of the 
 ### `<App>` and `<Header>` Components
 The `<App>` component filters a route and maps an incoming route to these specific components:
 * [`<HomePage>`](#homepage-component) 
-  * [`<NewsPanel>`]()
-    * [`<NewsItem>`]()
-    * [`<LoginPanel>`]()
+  * [`<NewsPanel>`](#newspanel-component)
+    * [`<NewsItem>`](#newsitem-component)
+    * [`<LoginPanel>`](#loginpanel-component)
   * [`<DescPanel>`](#descpanel-component)
 * [`<Editor>`](https://github.com/LD4P/sinopia_editor/wiki/React-Editor-Component) 
 * [`<ImportResourceTemplate>`](https://github.com/LD4P/sinopia_editor/wiki/React-ImportResourceTemplate-Component)

@@ -22,7 +22,11 @@
 #### `<InputLiteral>` Component
 #### `<InputListLOC>` Component
 #### `<InputLookupQA>` Component
+An `<InputLookupQA>` Component composed in `<ResourceTemplateForm>`:
 [[images/inputlookupqa.png|InputLookupQA Component]]
+
+An `<InputLookupQA>` Component composed in `<PropertyTemplateOutline>`:
+[[images/inputlookupqa-embedded.png|InputLookupQA Component]]
 #### `<PropertyRemark>` Component 
 #### `<PropertyTemplateOutline>`
 #### `<PropertyActionButtons>` Component with `<MintButton>` and `<AddButton>`

@@ -7,9 +7,11 @@ Besides creating editor specific [React][REACT] components, the Sinopia Editor c
 Sinopia's Linked Data Editor has a hierarchy of components with `<RootContainer>` being the top-level React component. The `RootContainer` imports the `<OffCanvas>` that is composed of two children, the `<OffCanvasMenu>` and the `<OffCanvasBody>` components all from the [react-offcampus](https://www.npmjs.com/package/react-offcanvas) module. This module provides the desired appearance and functionality for the **Help and Resources** portion of the user interface. The `<RootContainer>` also uses the [react-router-dom](https://reacttraining.com/react-router/) module that provides a `<BrowserRouter>` [React][REACT] component that has three routes; *homepage (default)*, *editor*, *templates*, *login*, *menu*, and *404* route for . These components are outlined in this image:
 
 * [`<RootContainer>`]()
-  * [`<OffCanvasBody>`]()
-    * [`<App>`]()
-  * [`<OffCanvasMenu>`]()
+  * [`<OffCanvasBody>`](https://www.npmjs.com/package/react-offcanvas#offcanvasbody)
+    * [`<BrowserRouter>`]()
+      * [`<App>`]()
+  * [`<OffCanvasMenu>`](https://www.npmjs.com/package/react-offcanvas#offcanvasmenu)
+    * [`<CanvasMenu>`]()
 
 [[images/offcanvas-router.png|OffCanvas Body and Menu with BrowserRouter]]
 

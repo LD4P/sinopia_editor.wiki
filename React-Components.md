@@ -8,7 +8,7 @@ Sinopia's Linked Data Editor has a hierarchy of components with `<RootContainer>
 
 * [`<RootContainer>`]()
   * [`<OffCanvasBody>`](https://www.npmjs.com/package/react-offcanvas#offcanvasbody)
-    * [`<BrowserRouter>`]()
+    * [`<BrowserRouter>`](https://reacttraining.com/react-router/web/api/BrowserRouter)
       * [`<App>`]()
   * [`<OffCanvasMenu>`](https://www.npmjs.com/package/react-offcanvas#offcanvasmenu)
     * [`<CanvasMenu>`]()

@@ -9,6 +9,12 @@
 #### `<RDFModal>` Component
 
 ### `<PropertyPanel>` and `<PropertyResourceTemplate>` Components
+* [`<PropertyResourceTemplate>`](https://github.com/LD4P/sinopia_editor/wiki/React-Editor-Component#propertyresourcetemplate)
+          * [`<PropertyTemplateOutline>`](https://github.com/LD4P/sinopia_editor/wiki/React-Editor-Component#propertytemplateoutline)
+            * [`<InputLiteral>`](https://github.com/LD4P/sinopia_editor/wiki/React-Editor-Component#inputliteral-component)
+            * [`<InputListLOC>`](https://github.com/LD4P/sinopia_editor/wiki/React-Editor-Component#inputlistloc-component)
+            * [`<InputLookupQA>`](https://github.com/LD4P/sinopia_editor/wiki/React-Editor-Component#inputlookupqa-component)
+            * [`<PropertyTemplateOutline>`](https://github.com/LD4P/sinopia_editor/wiki/React-Editor-Component#propertytemplateoutline)
 [[images/editor-property-panels.png|Editor Property Panels]]
 #### `<PropertyPanel>` Component
 #### `<PropertyResourceTemplate>`

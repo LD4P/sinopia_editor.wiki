@@ -59,8 +59,7 @@ repository.
 The `<DescPanel>` Component contains a short description of the Sinopia project. 
 
 ### `<Login>`, `<CanvasMenu>`, and `<FourOhFour>` Components
-The `<Login>` panel displays a message and then redirects to AWS Cognito login page that is passed into the running
-container.
+The `<Login>` route displays a message and then redirects to a specific AWS Cognito instance login page.
 
 [RDUX]: https://redux.js.org/
 [REACT]: https://reactjs.org/

@@ -49,12 +49,18 @@ The `<App>` component also contains the `<Footer>`.
 [[images/homepage-footer.png|HomePage and Footer Components]]
 
 #### `<NewsPanel>` Component
+The  `<NewsPanel>` Component contains the `<NewsItem>`, `<LoginPanel>` , and `<DescPanel>` Components. 
 ##### `<NewsItem>` Component
+The `<NewsItem>` Component is updated manually by the product owner and a pull request is generated on the Sinopia Editor
+repository.
 ##### `<LoginPanel>` Component
+
 #### `<DescPanel>` Component
+The `<DescPanel>` Component contains a short description of the Sinopia project. 
 
 ### `<Login>`, `<CanvasMenu>`, and `<FourOhFour>` Components
-
+The `<Login>` panel displays a message and then redirects to AWS Cognito login page that is passed into the running
+container.
 
 [RDUX]: https://redux.js.org/
 [REACT]: https://reactjs.org/

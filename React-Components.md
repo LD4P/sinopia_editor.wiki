@@ -6,12 +6,20 @@ Besides creating editor specific [React][REACT] components, the Sinopia Editor c
 ## Hierarchy and Composition of React Components
 Sinopia's Linked Data Editor has a hierarchy of components with `<RootContainer>` being the top-level React component. The `RootContainer` imports the `<OffCanvas>` that is composed of two children, the `<OffCanvasMenu>` and the `<OffCanvasBody>` components all from the [react-offcampus](https://www.npmjs.com/package/react-offcanvas) module. This module provides the desired appearance and functionality for the **Help and Resources** portion of the user interface. The `<RootContainer>` also uses the [react-router-dom](https://reacttraining.com/react-router/) module that provides a `<BrowserRouter>` [React][REACT] component that has three routes; *homepage (default)*, *editor*, *templates*, *login*, *menu*, and *404* route for . These components are outlined in this image:
 
-* [`<RootContainer>`]()
+The `<OffCanvasBody>` contains another React component from the 
+[react-router-dom](https://reacttraining.com/react-router/) third-party module that allows for the easy generation of
+a single-page application `<BrowserRouter>` [React][REACT] component that matches specific URL patterns into 
+multiple routes for base route `/` to the homepage, the `/editor` route to editor forms, a `/templates` route that
+displays a list of available templates and to upload a new resource template. Other supporting routes include the
+`/login` to allow the user to authenticate using AWS Cogntio, The `/menu` for the off-canvas help and resources 
+page, and a *404* route for unmatched routes entered by the user.   
+ 
+* [`<RootContainer>`](https://github.com/LD4P/sinopia_editor/blob/master/src/components/RootContainer.jsx)
   * [`<OffCanvasBody>`](https://www.npmjs.com/package/react-offcanvas#offcanvasbody)
     * [`<BrowserRouter>`](https://reacttraining.com/react-router/web/api/BrowserRouter)
-      * [`<App>`]()
+      * [`<App>`](https://github.com/LD4P/sinopia_editor/blob/master/src/components/App.jsx)
   * [`<OffCanvasMenu>`](https://www.npmjs.com/package/react-offcanvas#offcanvasmenu)
-    * [`<CanvasMenu>`]()
+    * [`<CanvasMenu>`](https://github.com/LD4P/sinopia_editor/blob/master/src/components/CanvasMenu.jsx)
 
 [[images/offcanvas-router.png|OffCanvas Body and Menu with BrowserRouter]]
 

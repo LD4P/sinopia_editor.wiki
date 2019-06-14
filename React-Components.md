@@ -21,6 +21,10 @@ page, and a *404* route for unmatched routes entered by the user.
   * [`<OffCanvasMenu>`](https://www.npmjs.com/package/react-offcanvas#offcanvasmenu)
     * [`<CanvasMenu>`](https://github.com/LD4P/sinopia_editor/blob/master/src/components/CanvasMenu.jsx)
 
+
+On the Sinopia's homepage, the top level React Components are outlined in the following image when the 
+**Help and Resources** is clicked and the `<OffCanvasMenu />` is displayed:
+
 [[images/offcanvas-router.png|OffCanvas Body and Menu with BrowserRouter]]
 
 The `<RootContainer>` also imports the `<App>` component that is a child of the `<BrowserRouter>` component.

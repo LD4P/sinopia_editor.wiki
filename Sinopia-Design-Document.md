@@ -59,3 +59,7 @@ First subsection uses body text but is bold. Subsequent subsections are in regul
 * Body text 
 * Border color = 928B81
 
+## Multiple values in a text field
+* Body text bold
+* Bgcolor= E8E2DC
+* Language icon=fa-language [&#xf1ab;]

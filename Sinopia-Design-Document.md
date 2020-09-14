@@ -62,5 +62,5 @@ First subsection uses body text but is bold. Subsequent subsections are in regul
 ## Multiple values in a text field
 * Body text bold
 * Bgcolor= E8E2DC
-* Language icon=fa-language [&#xf1ab;]
+* Language icon=fa-language [&#xf1ab;] (use this icon. I couldn't find the globe shown below as a font awesome icon)
 [[images/multvalue.png|Multiple values]]

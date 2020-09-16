@@ -61,7 +61,7 @@ First subsection uses body text but is bold. Subsequent subsections are in regul
 
 ## Multiple values in a text field
 1. Lookup allows single input
-** Box is grayed out once one value is entered to indicate user may only enter one value into this field. 
+* Box is grayed out once one value is entered to indicate user may only enter one value into this field. 
 * Gray bgcolor = F3F3F3, Gray border color = C9C9C9
 * Beige bgcolor of value = D7CEC4
 * If user wants to edit input, they click on the input and can edit it.

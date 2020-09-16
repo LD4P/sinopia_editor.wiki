@@ -60,7 +60,18 @@ First subsection uses body text but is bold. Subsequent subsections are in regul
 * Border color = 928B81
 
 ## Multiple values in a text field
-* Body text bold
-* Bgcolor= E8E2DC
+1. Lookup allows single input
+* Box is grayed out once one value is entered to indicate user may only enter one value into this field. 
+* Gray bgcolor = F3F3F3, Gray border color = C9C9C9
+* Beige bgcolor of value = D7CEC4
+* If user wants to edit input, they click on the input and can edit it.
+* If user wants to delete input, they click on the trash icon fa-trash-o [&#xf014;] 
+* If user wants to change the language, they click on the language icon fa-language [&#xf1ab;]
+* User clicks on the magnifying glass to open modal  fa-search [&#xf002;]
+2. Lookup allows multiple inputs: Box remains editable even if user enters multiple inputs.
+3. Literal allows single input: same as 1 above, except no magnifying glass, instead show diacritic which links to diacritic panel
+4. Literal allows multiple inputs
+5. Literal with extra long input: If input wraps, begin on new line. Place trash and language icons on last line, aligned right.
+
 * Language icon=fa-language [&#xf1ab;] (use this icon. I couldn't find the globe shown below as a font awesome icon)
 [[images/multvalue.png|Multiple values]]

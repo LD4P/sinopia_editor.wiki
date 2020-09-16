@@ -74,4 +74,4 @@ First subsection uses body text but is bold. Subsequent subsections are in regul
 5. Literal with extra long input: If input wraps, begin on new line. Place trash and language icons on last line, aligned right.
 
 * Language icon=fa-language [&#xf1ab;] (use this icon. I couldn't find the globe shown below as a font awesome icon)
-[[images/multvalue.png|Multiple values]]
+[[images/multivalue.png|Multiple values]]

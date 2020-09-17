@@ -74,7 +74,7 @@ First subsection uses body text but is bold. Subsequent subsections are in regul
 5. Literal with extra long input: If input wraps, begin on new line. Place trash and language icons on last line, aligned right.
 
 * Language icon=fa-language [&#xf1ab;] 
-[[images/multivalue.png|Multiple values]]
+[[images/multivalue02.png|Multiple values]]
 
 ## Lookup Modal
 When user clicks the magnifying glass icon in a lookup field, this modal will open.

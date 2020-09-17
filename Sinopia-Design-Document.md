@@ -75,3 +75,17 @@ First subsection uses body text but is bold. Subsequent subsections are in regul
 
 * Language icon=fa-language [&#xf1ab;] 
 [[images/multivalue.png|Multiple values]]
+
+## Lookup Modal
+When user clicks the magnifying glass icon in a lookup field, this modal will open.
+
+* Text field at top where user can search
+* Results are displayed by authority
+* Authorities are listed as tabs. When user clicks tab, they see the results that are returned with that authority.
+* Results display in a list with the search result bolded and other content below it in plain text.
+* Images appear to the left of the search result if available.
+* User can click on any of the items listed, and it will be populated in the field on the previous page.
+* If user can't find items, they can click the 'x' in the upper right corner to close the modal.
+
+[[images/images/lookup-modal.png|Lookup QA Modal]
+

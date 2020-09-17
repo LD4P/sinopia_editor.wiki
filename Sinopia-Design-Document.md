@@ -86,6 +86,8 @@ When user clicks the magnifying glass icon in a lookup field, this modal will op
 * Images appear to the left of the search result if available.
 * User can click on any of the items listed, and it will be populated in the field on the previous page.
 * If user can't find items, they can click the 'x' in the upper right corner to close the modal.
+* Dark beige for header bgcolor = D0C1A8
+* Light beige for modal bgcolor = F0EAE4
 
 [[images/lookup-modal.png|Lookup QA Modal]]
 

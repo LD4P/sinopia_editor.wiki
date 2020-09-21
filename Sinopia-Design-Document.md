@@ -65,6 +65,7 @@ First subsection uses body text but is bold. Subsequent subsections are in regul
 * Gray bgcolor = F3F3F3, Gray border color = C9C9C9
 * Beige bgcolor of value = D7CEC4
 * border color of line between text and icons: 979797
+* font size = body text bold
 * If user wants to edit input, they click on the input and can edit it.
 * If user wants to delete input, they click on the trash icon fa-trash-o [&#xf014;] 
 * User clicks on the magnifying glass to open modal  fa-search [&#xf002;]
